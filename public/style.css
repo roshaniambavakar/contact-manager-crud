@@ -1,0 +1,65 @@
+body {
+    background-color: #f4f7fc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+table {
+    background: white;
+}
+
+table th,
+table td {
+    vertical-align: middle;
+    text-align: center;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+h2 {
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1000px;
+}
+
+.form-control {
+    border-radius: 8px;
+}
+
+textarea {
+    resize: none;
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f1f5ff;
+}
+
+.btn-success,
+.btn-primary,
+.btn-warning,
+.btn-danger {
+    margin: 2px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    color: gray;
+}
